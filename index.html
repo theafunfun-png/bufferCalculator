@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+
+  <!-- Makes it work properly on mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+  <h1> Buffer Calculator</h1>
+  <!-- Preset buttons -->
+  <div class="preset">
+    <button onclick="setY(5/100)">5%</button>
+    <button onclick="setY(2.5/100)">2.5%</button>
+    <button onclick="setY(1/100)">1%</button>
+    <button onclick="setY(0.5/100)">0.5%</button>
+    <button onclick="setY(0.25/100)">0.25%</button>
+  </div>
+  <div class="formula-select">
+  <button onclick="setFormula(1)">Upper Buffer</button>
+  <button onclick="setFormula(2)">Lower Buffer</button>
+  </div>
+
+  <div class="calculator">
+
+  <!-- Inputs -->
+  <input type="text" id="input1" placeholder="$" onclick="setActive('input1')" readonly>
+  <input type="text" id="input2" placeholder="%" readonly>
+
+  <!-- Result -->
+  <input type="text" id="result" placeholder="Buffer Value" readonly>
+
+  <!-- Numpad -->
+  <div class="buttons">
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+    <button onclick="clearField()">C</button>
+
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+    <button onclick="deleteLast()">⌫</button>
+
+    <button onclick="add('1')">1</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('3')">3</button>
+    <button onclick="calculate()">=</button>
+
+    <button onclick="add('0')" class="zero">0</button>
+    <button onclick="add('.')">.</button>
+  </div>
+
+  </div>
+
+  <!-- Link to JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

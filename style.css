@@ -1,0 +1,111 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Main container: two columns */
+.main-container {
+  display: flex;
+  gap: 20px;
+}
+
+/* Left column: presets + formulas */
+.presets {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.presets h3 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.presets button {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.presets button.active {
+  background: #00c853;
+  color: white;
+}
+
+/* Formula buttons stacked under presets */
+.formula-select {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.formula-select button.active {
+  background: #00c853;
+  color: white;
+}
+
+/* Right column: calculator */
+.calculator {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  text-align: right;
+}
+
+/* Numpad buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #666;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button.zero {
+  grid-column: span 2;
+}
